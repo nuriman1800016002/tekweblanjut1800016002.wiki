@@ -4,5 +4,9 @@
 2. Arahkan kedalam folder yang sudah dibuat tadi. Karena disini saya menggunakan windows maka dapat dilakukan dengan cara menuliskan perintah **cd /path/to/folder**. Setelah masuk kedalam folder aplikasi angular tulislah perintah **ng serve**, dan tanda proses ini berhasil adalah munculnya informasi **Compiled successfully**. Buka browser Anda dan arahkan ke alamat **localhost:4200**. 
 ![2](https://user-images.githubusercontent.com/62323154/79305316-609e7d00-7f1d-11ea-8a83-3a90be10e4f7.PNG)
 
-3. Memasang template
+3. **Memasang template**
 Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulislah perintah: **ng add @angular/material**.
+![3](https://user-images.githubusercontent.com/62323154/79305998-9a23b800-7f1e-11ea-99cf-fb7236d7242a.PNG)
+
+4. Menerapkan Template dalam Aplikasi
+  1. Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:

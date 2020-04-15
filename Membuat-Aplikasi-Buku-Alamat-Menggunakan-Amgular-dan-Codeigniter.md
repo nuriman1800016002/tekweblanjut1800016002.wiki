@@ -1,4 +1,8 @@
 1. Membuat project baru angular di Commandl ine(CMD) jika menggunakan windows atau aplikasi terminal jika menggunakan Linux, kemudian tuliskan perintah : **ng new buku-alamat**
 ![1](https://user-images.githubusercontent.com/62323154/79305048-cdfdde00-7f1c-11ea-8a2f-ceaa388e1f55.PNG)
 
-2. Arahkan kedalam folder yang sudah dibuat tadi. Karena disini saya menggunakan windows maka dapat dilakukan dengan cara menuliskan perintah **cd /path/to/folder**.
+2. Arahkan kedalam folder yang sudah dibuat tadi. Karena disini saya menggunakan windows maka dapat dilakukan dengan cara menuliskan perintah **cd /path/to/folder**. Setelah masuk kedalam folder aplikasi angular tulislah perintah **ng serve**, dan tanda proses ini berhasil adalah munculnya informasi **Compiled successfully**. Buka browser Anda dan arahkan ke alamat **localhost:4200**. 
+![2](https://user-images.githubusercontent.com/62323154/79305316-609e7d00-7f1d-11ea-8a83-3a90be10e4f7.PNG)
+
+3. Memasang template
+Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulislah perintah: **ng add @angular/material**.

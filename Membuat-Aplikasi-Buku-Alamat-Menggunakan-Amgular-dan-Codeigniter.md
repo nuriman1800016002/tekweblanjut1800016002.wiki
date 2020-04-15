@@ -8,5 +8,8 @@
 Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulislah perintah: **ng add @angular/material**.
 ![3](https://user-images.githubusercontent.com/62323154/79305998-9a23b800-7f1e-11ea-99cf-fb7236d7242a.PNG)
 
-4. Menerapkan Template dalam Aplikasi
-  1. Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
+4. Menerapkan Template dalam Aplikasi, Buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
+![10](https://user-images.githubusercontent.com/62323154/79307567-4a92bb80-7f21-11ea-8ac1-1e63a70dccc1.PNG)
+
+5. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+

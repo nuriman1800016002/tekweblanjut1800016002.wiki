@@ -22,3 +22,8 @@ Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar beriku
 
 7. ### Membuat Toolbar
 - Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+
+![13](https://user-images.githubusercontent.com/62323154/79308559-00123e80-7f23-11ea-960b-6aed3f9784e6.PNG)
+- Tambahkan modul komponen Button pada **app.module.ts**
+
+

@@ -12,4 +12,8 @@ Material desain dapat diakses melalui http://material.angular.io. Untuk menginte
 ![10](https://user-images.githubusercontent.com/62323154/79307567-4a92bb80-7f21-11ea-8ac1-1e63a70dccc1.PNG)
 
 5. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+![11](https://user-images.githubusercontent.com/62323154/79307818-b543f700-7f21-11ea-924a-585d7fc418ae.PNG)
+
+6. Membuat Desain UI
+Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar berikut:
 

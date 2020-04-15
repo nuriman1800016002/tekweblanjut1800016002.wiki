@@ -26,4 +26,7 @@ Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar beriku
 ![13](https://user-images.githubusercontent.com/62323154/79308559-00123e80-7f23-11ea-960b-6aed3f9784e6.PNG)
 - Tambahkan modul komponen Button pada **app.module.ts**
 
+![14](https://user-images.githubusercontent.com/62323154/79308788-7020c480-7f23-11ea-9fcb-bb2ab625348f.PNG)
+- Tambahkan button pada app.component.html didalam Toolbar
+
 

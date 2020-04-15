@@ -32,5 +32,8 @@ Desain User Interface (UI) yang akan kita buat adalah seperti pada gambar beriku
 ![15](https://user-images.githubusercontent.com/62323154/79309089-ef15fd00-7f23-11ea-8969-8c08dded32b1.PNG)
 
 ### 8. Membuat Card Daftar Alamat
-- Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+- Memasukkan komponen Card, List, dan Icon kedalam **app.module.ts**
+
+![16](https://user-images.githubusercontent.com/62323154/79309458-8713e680-7f24-11ea-89cd-d4212c7b3ee6.PNG)
+- Membuat desain card pada **app.component.html**
 
